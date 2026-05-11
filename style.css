@@ -1,0 +1,263 @@
+/* variabili per colori e spazi cosi rende facile cambiare il tema in futuro */
+:root {
+    --colore-primario: #2c3e50;
+    --colore-secondario: #3498db;
+    --colore-sfondo: #f8f9fa;
+    --colore-testo: #333333;
+    --font-principale: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --margine-standard: 20px;
+}
+
+/* reset base per evitare margini imprevedibili tra browser */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-principale);
+    color: var(--colore-testo);
+    line-height: 1.6;
+    background-color: var(--colore-sfondo);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* fa rimanere il footer in basso */
+}
+
+/* contenitore centrale per allineare il contenuto */
+.contenitore {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: var(--margine-standard) 0;
+}
+
+/* HEADER E NAVIGACION */
+header {
+    background-color: var(--colore-primario);
+    color: white;
+    padding: var(--margine-standard) 0;
+}
+
+header .contenitore {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    position: relative;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.menu-lista {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.menu-lista a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.menu-lista a:hover,
+.menu-lista a.attivo {
+    background-color: var(--colore-secondario);
+}
+
+/* pulsante menu per telefono (nascosto su desktop) */
+.pulsante-menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* CONTENUTO PRINCIPALE */
+main {
+    flex: 1; /* mette il footer verso il basso */
+    padding: 40px 0;
+}
+
+h1, h2 {
+    color: var(--colore-primario);
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.sezione {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* MODULO DI CONTATTO */
+.modulo-contatto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+.modulo-contatto label {
+    font-weight: bold;
+}
+
+.modulo-contatto input,
+.modulo-contatto textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.modulo-contatto button {
+    padding: 12px;
+    background-color: var(--colore-secondario);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.modulo-contatto button:hover {
+    background-color: #2980b9;
+}
+
+.messaggio-errore {
+    color: #c0392b;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--colore-primario);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+/* RESPONSIVE: ADATTAMENTO PER SCHERMI PICCOLI */
+@media (max-width: 768px) {
+    .pulsante-menu {
+        display: block; /* Mostra il pulsante hamburger */
+    }
+
+    .menu-lista {
+        display: none; /* Nasconde il menu su mobile */
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--colore-primario);
+        padding: 20px;
+        gap: 10px;
+    }
+
+    .menu-lista.aperto {
+        display: flex; /* Mostra il menu quando ha la classe 'aperto' */
+    }
+}
+
+
+/* Emoji segreta nel footer */
+.emoji-segreta {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+    opacity: 0.1;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.emoji-segreta:hover {
+    opacity: 1;
+    transform: scale(1.2) rotate(5deg);
+}
+
+/* Tooltip divertente */
+.emoji-segreta::before {
+    content: "...";
+    position: absolute;
+    bottom: 50px;
+    right: 0;
+    background: var(--colore-primario);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.emoji-segreta:hover::before {
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti | EcoRipara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="contenitore">
+            <a href="index.html" class="logo">EcoRipara</a>
+            <nav>
+                <button class="pulsante-menu" aria-label="Apri menu">☰</button>
+                <ul class="menu-lista">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="chi-siamo.html">Chi Siamo</a></li>
+                    <li><a href="servizi.html">Servizi</a></li>
+                    <li><a href="contatti.html" class="attivo">Contatti</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenitore">
+        <section class="sezione">
+            <h1>Contattaci</h1>
+            <p>Hai un dispositivo da riparare o vuoi un preventivo? Compila il modulo qui sotto o vieni a trovarci in laboratorio.</p>
+            
+            <div style="display: flex; flex-wrap: wrap; gap: 30px; margin-top: 20px;">
+                <div style="flex: 1; min-width: 300px;">
+                    <h2>📍 Dove Siamo</h2>
+                    <p><strong>Indirizzo:</strong> Via Torino 45, 10034 Chivasso (TO)</p>
+                    <p><strong>Telefono:</strong> +39 011 1234567</p>
+                    <p><strong>Email:</strong> info@ecoripara.it</p>
+                    <p><strong>Orari:</strong> Lun-Ven 9:00-18:30 | Sab 9:00-12:30</p>
+                    <img src="img/mappa.png" alt="Mappa posizione laboratorio EcoRipara in Via Torino 45, Chivasso" style="width:100%; border-radius:8px;">
+                 </div>
+
+                <div style="flex: 1; min-width: 300px;">
+                    <h2>✉️ Scrivici un messaggio</h2>
+                    <form id="modulo-contatto" class="modulo-contatto">
+                        <label for="nome">Nome e Cognome</label>
+                        <input type="text" id="nome" name="nome" required>
+
+                        <label for="email">Indirizzo Email</label>
+                        <input type="email" id="email" name="email" required>
+
+                        <label for="messaggio">Messaggio</label>
+                        <textarea id="messaggio" name="messaggio" rows="5" required></textarea>
+
+                        <button type="submit">Invia Richiesta</button>
+                        <div id="box-errore" class="messaggio-errore"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="contenitore">
+            <p>&copy; 2026 EcoRipara S.r.l. | P.IVA 12345768901 | Tutti i diritti riservati.</p>
+        </div>
+
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" 
+               target="_blank" 
+               class="emoji-segreta" 
+               title="Un piccolo segreto...">🤫
+            </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
